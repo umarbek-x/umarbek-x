@@ -1,130 +1,178 @@
-<h1 align="center">I'm Umarbek</h1>
+<div align="center">
 
-<h3 align="center">
-Backend Software Engineer passionate about building scalable systems with Go.
-</h3>
+# 👋 Hi, I'm Umarbek
+
+### Junior Go Backend Engineer
+
+Building reliable backend applications with Go, PostgreSQL, and Docker.
+
+I'm currently looking for a **Backend Engineer** or **Go Developer Internship/Junior** opportunity.
+
+<p>
+<img src="https://komarev.com/ghpvc/?username=umarbek-x&label=Profile%20Views&color=0e75b6&style=flat" />
+<img src="https://img.shields.io/github/followers/umarbek-x?style=social" />
+</p>
+
+</div>
 
 ---
 
-## 🚀 About Me
+# 🚀 About Me
 
-- 🎓 Computer Science student
-- 💻 Backend engineer specializing in Go
+- 🎓 Computer Science student at Webster University
+- 💻 Junior Backend Engineer specializing in Go
 - 🐧 Linux enthusiast
-- 📚 Currently learning distributed systems and backend architecture
+- 📚 Passionate about backend development and scalable systems
+- 🚀 Currently improving my skills through real-world projects
 - 🎯 Goal: Build software used by millions of people
-- 🚀 Founder in progress
 
 ---
 
-## 🛠 Tech Stack
+# 💻 Tech Stack
 
 ### Languages
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=go" />
+<img src="https://skillicons.dev/icons?i=postgres" />
+</p>
+
+---
 
 ### Backend
 
-- Go
-- Gin
-- Gorilla Mux
-- REST APIs
-- gRPC
-- JWT Authentication
+<p>
+<img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Clean_Architecture-4CAF50?style=for-the-badge"/>
+</p>
 
-### Databases
+- RESTful API Development
+- CRUD Applications
+- Authentication & Authorization
+- JWT Authentication
+- Error Handling
+- Logging
+
+---
+
+### Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres" />
+</p>
 
 - PostgreSQL
 
-### Messaging
+---
 
-- RabbitMQ
+### Tools
 
-### DevOps
+<p>
+<img src="https://skillicons.dev/icons?i=git" />
+<img src="https://skillicons.dev/icons?i=github" />
+<img src="https://skillicons.dev/icons?i=docker" />
+<img src="https://skillicons.dev/icons?i=linux" />
+</p>
 
-- Docker
 - Docker Compose
-- Git
-- GitHub Actions
-
-### Operating Systems
-
-- Linux (Ubuntu)
+- Postman
+- Swagger (OpenAPI)
+- DBeaver
+- Make / Makefile
 
 ---
 
-## 📌 Featured Projects
+# 📂 Featured Projects
 
-### 🎵 LYRA
+## 📝 ToDo REST API
 
-A lightweight terminal music player written in Go.
+Backend REST API built with Go following Clean Architecture principles.
 
-**Tech**
+### Features
 
-- Go
-- Bubble Tea
-- Oto
-- Terminal UI
-
-Repository:
-https://github.com/umarbek-x/LYRA
+- JWT Authentication
+- PostgreSQL
+- Database Migrations
+- Docker Compose
+- Swagger Documentation
+- CRUD Operations
+- Structured Logging
 
 ---
 
-### 🤖 Voxly
+## 🤖 Voxly
 
 Telegram booking platform for IELTS speaking sessions.
 
-**Features**
+### Features
 
-- Telegram Bot
-- Admin Panel
-- Booking System
-- Session Management
-
-**Tech**
-
-- Go
-- Gin
+- REST API
+- JWT Authentication
 - PostgreSQL
 - Docker
-- JWT
+- Session Management
+- Booking System
 
 ---
 
-## 📖 Currently Learning
+## 🎵 LYRA
+
+A lightweight terminal music player written in Go.
+
+### Built With
+
+- Go
+- Bubble Tea
+- Terminal UI
+
+---
+
+# 📖 Currently Learning
 
 - Distributed Systems
+- System Design
+- Microservices
 - Kafka
 - Kubernetes
-- System Design
-- Event-Driven Architecture
 
 ---
 
-## 📈 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=umarbek-x&show_icons=true&theme=github_dark)
+# 📊 GitHub Stats
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=umarbek-x&layout=compact&theme=github_dark)
+<p align="center">
 
----
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=umarbek-x&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-## 🎯 2026 Goals
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umarbek-x&layout=compact&theme=tokyonight&hide_border=true"/>
 
-- Build production-ready Go applications
-- Master distributed systems
-- Contribute to open source
-- Launch Voxly
-- Grow LYRA into a complete terminal music player
-- Build my own software company
+</p>
 
 ---
 
-## 📫 Connect
+# 🎯 2026 Goals
 
-GitHub:
-https://github.com/umarbek-x
+- 💼 Land my first Backend Engineer position
+- 🚀 Launch Voxly
+- 📚 Deepen my knowledge of distributed systems
+- 🌍 Contribute to open source
+- 🏢 Build my own software company
 
 ---
 
-> "The best way to predict the future is to build it."
+# 📫 Contact
+
+📧 **Email:** umarbekxaydaraliyev@gmail.com
+
+💻 **GitHub:** https://github.com/umarbek-x
+
+---
+
+<div align="center">
+
+> **"The best way to predict the future is to build it."**
+
+⭐ Thanks for visiting my profile!
+
+</div>
