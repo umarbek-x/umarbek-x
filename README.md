@@ -139,18 +139,6 @@ A lightweight terminal music player written in Go.
 
 ---
 
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=umarbek-x&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umarbek-x&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
 # 🎯 2026 Goals
 
 - 💼 Land my first Backend Engineer position
@@ -163,7 +151,7 @@ A lightweight terminal music player written in Go.
 
 # 📫 Contact
 
-📧 **Email:** umarbekxaydaraliyev@gmail.com
+📧 **Email:** umarbekxaydaraliyev7@gmail.com
 
 💻 **GitHub:** https://github.com/umarbek-x
 
