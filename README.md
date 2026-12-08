@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="A lone figure on a wheat hill watching a longship sail at dawn" />
+<img src="./assets/banner.jpg" width="100%" alt="Thorfinn with his head bowed against a golden sunset" />
 
 <a href="https://github.com/umarbek-x">
   <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=22&duration=3800&pause=1200&color=E7B98A&center=true&vCenter=true&width=640&lines=I+have+no+enemies.;Go+backend+developer+from+Tashkent;Learning+by+building%2C+one+project+at+a+time;Slow+is+smooth.+Smooth+is+fast." alt="Typing intro" />
@@ -20,7 +20,7 @@
 <table>
 <tr>
 <td width="36%" valign="top">
-<img src="./assets/sword-in-field.svg" width="100%" alt="A sword left in a wheat field at sunrise" />
+<img src="./assets/field-rest.jpg" width="100%" alt="A man resting in a green field beside a white lamb" />
 </td>
 <td valign="top">
 
