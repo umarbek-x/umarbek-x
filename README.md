@@ -1,6 +1,6 @@
-<div align="center">
+https://github.com/user-attachments/assets/81b92043-a397-48f2-ae8d-dfcbfd7c7e0a
 
-<img src="./assets/banner.jpg" width="100%" alt="Thorfinn with his head bowed against a golden sunset" />
+<div align="center">
 
 <a href="https://github.com/umarbek-x">
   <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=22&duration=3800&pause=1200&color=E7B98A&center=true&vCenter=true&width=640&lines=I+have+no+enemies.;Go+backend+developer+from+Tashkent;Learning+by+building%2C+one+project+at+a+time;Slow+is+smooth.+Smooth+is+fast." alt="Typing intro" />
