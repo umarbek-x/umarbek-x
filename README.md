@@ -1,4 +1,4 @@
-https://github.com/user-attachments/assets/81b92043-a397-48f2-ae8d-dfcbfd7c7e0a
+<img src="https://i.pinimg.com/originals/fa/fe/8d/fafe8d73fde5ebf038334c97e0a4a952.jpg" width="100%" alt="Thorfinn manga banner" />
 
 <div align="center">
 
@@ -13,16 +13,7 @@ https://github.com/user-attachments/assets/81b92043-a397-48f2-ae8d-dfcbfd7c7e0a
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" />
-
 <h2 align="center">Biography</h2>
-
-<table>
-<tr>
-<td width="36%" valign="top">
-<img src="./assets/field-rest.jpg" width="100%" alt="A man resting in a green field beside a white lamb" />
-</td>
-<td valign="top">
 
 - Hi, I'm **Umarbek Xaydaraliyev**, a third-year **Computer Science** student at **Webster University in Tashkent** and a Go backend developer in the making.
 - I taught myself backend development by building small projects with **REST and gRPC APIs, PostgreSQL, MongoDB and Docker**.
@@ -30,12 +21,6 @@ https://github.com/user-attachments/assets/81b92043-a397-48f2-ae8d-dfcbfd7c7e0a
 - Every project I start teaches me something, and I go back and fix my old mistakes instead of hiding them.
 - I speak **Uzbek**, **Russian** and **English**.
 - Right now I'm looking for a **Go backend internship or junior role**. Contact links are below ↓
-
-</td>
-</tr>
-</table>
-
-<img src="./assets/divider.svg" width="100%" />
 
 <h2 align="center">The Forge</h2>
 
@@ -60,8 +45,6 @@ https://github.com/user-attachments/assets/81b92043-a397-48f2-ae8d-dfcbfd7c7e0a
 <img src="https://img.shields.io/badge/Telegram_Bot_API-0b1020?style=for-the-badge&logo=telegram&logoColor=E7B98A" />
 <img src="https://img.shields.io/badge/Makefile-0b1020?style=for-the-badge&logo=gnu&logoColor=E7B98A" />
 </p>
-
-<img src="./assets/divider.svg" width="100%" />
 
 <h2 align="center">Voyages</h2>
 <p align="center"><i>Personal learning projects. Every one of them is still a work in progress.</i></p>
@@ -113,8 +96,6 @@ A simple REST API for practising project structure, database access and Swagger 
 </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" />
-
 <h2 align="center">The Road</h2>
 
 | | |
@@ -123,8 +104,6 @@ A simple REST API for practising project structure, database access and Swagger 
 | 📚 **Coursework** | Data Structures, Computer Architecture and Design, Computer Networks |
 | ⚔️ **Self-study** | Go backend development, Udemy course certificate · 2025 to now |
 | 🧭 **Next on the map** | Distributed systems, system design, Kafka, Kubernetes |
-
-<img src="./assets/divider.svg" width="100%" />
 
 <h2 align="center">Send a Raven</h2>
 
