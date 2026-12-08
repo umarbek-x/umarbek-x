@@ -15,12 +15,23 @@
 
 <h2 align="center">Biography</h2>
 
+<table>
+<tr>
+<td width="36%" valign="top">
+<img src="./assets/field-rest.jpg" width="100%" alt="A man resting in a green field beside a white lamb" />
+</td>
+<td valign="top">
+
 - Hi, I'm **Umarbek Xaydaraliyev**, a third-year **Computer Science** student at **Webster University in Tashkent** and a Go backend developer in the making.
 - I taught myself backend development by building small projects with **REST and gRPC APIs, PostgreSQL, MongoDB and Docker**.
 - I like Go for its quiet strength: goroutines, channels, worker pools, `context` and generics.
 - Every project I start teaches me something, and I go back and fix my old mistakes instead of hiding them.
 - I speak **Uzbek**, **Russian** and **English**.
 - Right now I'm looking for a **Go backend internship or junior role**. Contact links are below ↓
+
+</td>
+</tr>
+</table>
 
 <h2 align="center">The Forge</h2>
 
